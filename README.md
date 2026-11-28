@@ -1,9 +1,9 @@
-# 🤖 Nirikshan — Working Model ✨🌷
+# 🤖 Nirikshan — Working Model ✨💠
 
-![HTML5](https://img.shields.io/badge/HTML5-FB7185?style=for-the-badge&logo=html5&logoColor=white)
-![Prototype](https://img.shields.io/badge/Working%20Model-Live%20UI-F472B6?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=for-the-badge&logo=html5&logoColor=white)
+![Prototype](https://img.shields.io/badge/Working%20Model-Live%20UI-0284C7?style=for-the-badge)
 
-> *"When the working model actually looks aesthetic AND solves a real-world SLA problem:"* ✨💖
+> *"When the working model actually looks aesthetic AND solves a real-world SLA problem:"* ✨
 
 <p align="center">
   <img src="https://media.giphy.com/media/TiOBBBMHnnfqyBZobs/giphy.gif" width="260" alt="Nirikshan working model meme" />
@@ -11,7 +11,7 @@
 
 ---
 
-## 🌸 About This Project
+## 🌿 About This Project
 
 This repository contains the **working interactive HTML/CSS/JS prototype** (`working model of nirishka`) for **Nirikshan — The Desk Light That Catches Delays Before They Happen**, visualizing service queues, SLA deadlines, and early-warning desk alerts.
 
@@ -21,4 +21,4 @@ This repository contains the **working interactive HTML/CSS/JS prototype** (`wor
 
 ## ▶️ How to Preview
 
-Rename or open `working model of nirishka` as `.html` in your browser! 🌸
+Rename or open `working model of nirishka` as `.html` in your browser! 🌿
