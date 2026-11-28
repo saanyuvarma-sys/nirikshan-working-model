@@ -1,4 +1,4 @@
-# Nirikshan — Working Prototype
+# 🤖 Nirikshan — Working Prototype
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -16,3 +16,7 @@ This repository contains `working model of nirishka`, a self-contained HTML/CSS/
 ## Usage
 
 Open `working model of nirishka` (or rename with a `.html` extension) in any modern web browser.
+
+<p align="center">
+  <img src="https://media.giphy.com/media/1oF1KAEYvmXBMo6uTS/giphy.gif" width="260" alt="nirikshan-working-model preview" />
+</p>
