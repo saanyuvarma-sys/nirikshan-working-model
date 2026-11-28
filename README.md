@@ -1,7 +1,7 @@
-# 🤖 Nirikshan — Working Prototype
+# 🤖 Nirikshan — Working Prototype 🛰️
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 A standalone interactive web prototype demonstrating predictive SLA monitoring and desk-level delay visualization for **Nirikshan**.
 
@@ -17,6 +17,8 @@ This repository contains `working model of nirishka`, a self-contained HTML/CSS/
 
 Open `working model of nirishka` (or rename with a `.html` extension) in any modern web browser.
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/1oF1KAEYvmXBMo6uTS/giphy.gif" width="220" alt="nirikshan-working-model preview" />
+  <img src="https://media.giphy.com/media/1oF1KAEYvmXBMo6uTS/giphy.gif" width="240" alt="nirikshan-working-model preview" />
 </p>
