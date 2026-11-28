@@ -5,18 +5,18 @@
 
 A standalone interactive web prototype demonstrating predictive SLA monitoring and desk-level delay visualization for **Nirikshan**.
 
-## Overview
+## 📌 Overview
 
 This repository contains `working model of nirishka`, a self-contained HTML/CSS/JS prototype illustrating how service request queues, SLA deadlines, and early-warning indicators can be surfaced in an operational dashboard.
 
-## Repository Structure
+## 📁 Repository Structure
 
 - `working model of nirishka` — Standalone HTML/CSS/JS prototype
 
-## Usage
+## ▶️ Usage
 
 Open `working model of nirishka` (or rename with a `.html` extension) in any modern web browser.
 
 <p align="center">
-  <img src="https://media.giphy.com/media/1oF1KAEYvmXBMo6uTS/giphy.gif" width="260" alt="nirikshan-working-model preview" />
+  <img src="https://media.giphy.com/media/1oF1KAEYvmXBMo6uTS/giphy.gif" width="220" alt="nirikshan-working-model preview" />
 </p>
