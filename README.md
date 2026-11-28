@@ -1,2 +1,17 @@
-# nirikshan-working-model
-Government offices and large organisations handle countless citizen and customer service requests, each with its own deadline or Service Level Agreement (SLA). Monitoring all of them by hand makes it hard to catch a delay before it actually happens.  Your task is to build an AI system that looks at historical service data 
+# 🤖 Nirikshan — Working Model
+
+**Working web prototype for Nirikshan: visualizing and catching SLA delays before they happen.**
+
+---
+
+## 🚀 Overview
+
+This repository contains the working HTML/CSS/JS prototype (`working model of nirishka`) for **Nirikshan — The Desk Light That Catches Delays Before They Happen**, focused on surfacing service request delays and SLA risks across desks.
+
+## 📁 Repository Contents
+
+- `working model of nirishka` — Complete standalone HTML/CSS/JS web prototype
+
+## ▶️ Preview Locally
+
+Rename or open `working model of nirishka` as `.html` in any modern web browser to explore the interactive prototype.
