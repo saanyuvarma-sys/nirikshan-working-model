@@ -1,17 +1,29 @@
 # 🤖 Nirikshan — Working Model
 
-**Working web prototype for Nirikshan: visualizing and catching SLA delays before they happen.**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![AI Prototype](https://img.shields.io/badge/Prototype-Working%20Model-2E7D5B?style=for-the-badge)
+
+> *"Problem statement: 10 paragraphs. Working model: one clean interactive prototype."* 😎⚡
+
+<p align="center">
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="320" alt="Coding furiously meme" />
+</p>
 
 ---
 
-## 🚀 Overview
+## 🚀 Detailed Project Overview
 
-This repository contains the working HTML/CSS/JS prototype (`working model of nirishka`) for **Nirikshan — The Desk Light That Catches Delays Before They Happen**, focused on surfacing service request delays and SLA risks across desks.
+This repository hosts the **working interactive prototype** (`working model of nirishka`) for **Nirikshan — The Desk Light That Catches Delays Before They Happen**. It demonstrates how historical service data and SLA deadlines can be visualized to flag at-risk citizen requests and desk bottlenecks before delays occur.
+
+## ✨ What's Inside
+
+- 🖥️ **Standalone Interactive UI** — Styled with custom palettes and typography (`Baloo 2`, `Mukta`, `IBM Plex Mono`) for clear operational monitoring.
+- 🚦 **SLA Risk Visualization** — Demonstrates early-warning status indicators across service desks.
 
 ## 📁 Repository Contents
 
-- `working model of nirishka` — Complete standalone HTML/CSS/JS web prototype
+- `working model of nirishka` — Complete standalone HTML/CSS/JS prototype
 
-## ▶️ Preview Locally
+## ▶️ How to Preview
 
-Rename or open `working model of nirishka` as `.html` in any modern web browser to explore the interactive prototype.
+Rename or open `working model of nirishka` with a `.html` extension in any modern web browser.
