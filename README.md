@@ -1,29 +1,24 @@
-# 🤖 Nirikshan — Working Model
+# 🤖 Nirikshan — Working Model ✨🌷
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![AI Prototype](https://img.shields.io/badge/Prototype-Working%20Model-2E7D5B?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-FB7185?style=for-the-badge&logo=html5&logoColor=white)
+![Prototype](https://img.shields.io/badge/Working%20Model-Live%20UI-F472B6?style=for-the-badge)
 
-> *"Problem statement: 10 paragraphs. Working model: one clean interactive prototype."* 😎⚡
+> *"When the working model actually looks aesthetic AND solves a real-world SLA problem:"* ✨💖
 
 <p align="center">
-  <img src="https://api.memegen.link/images/stonks/On-time_government_approvals/With_Nirikshan_SLA_tracking.png" width="320" alt="Coding furiously meme" />
+  <img src="https://api.memegen.link/images/stonks/On-time_approvals_and_happy_citizens/With_Nirikshan_working_model.png" width="380" alt="Nirikshan working model meme" />
 </p>
 
 ---
 
-## 🚀 Detailed Project Overview
+## 🌸 About This Project
 
-This repository hosts the **working interactive prototype** (`working model of nirishka`) for **Nirikshan — The Desk Light That Catches Delays Before They Happen**. It demonstrates how historical service data and SLA deadlines can be visualized to flag at-risk citizen requests and desk bottlenecks before delays occur.
+This repository contains the **working interactive HTML/CSS/JS prototype** (`working model of nirishka`) for **Nirikshan — The Desk Light That Catches Delays Before They Happen**, visualizing service queues, SLA deadlines, and early-warning desk alerts.
 
-## ✨ What's Inside
-
-- 🖥️ **Standalone Interactive UI** — Styled with custom palettes and typography (`Baloo 2`, `Mukta`, `IBM Plex Mono`) for clear operational monitoring.
-- 🚦 **SLA Risk Visualization** — Demonstrates early-warning status indicators across service desks.
-
-## 📁 Repository Contents
+## 📁 Files Inside
 
 - `working model of nirishka` — Complete standalone HTML/CSS/JS prototype
 
 ## ▶️ How to Preview
 
-Rename or open `working model of nirishka` with a `.html` extension in any modern web browser.
+Rename or open `working model of nirishka` as `.html` in your browser! 🌸
