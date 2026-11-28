@@ -6,7 +6,7 @@
 > *"When the working model actually looks aesthetic AND solves a real-world SLA problem:"* ✨💖
 
 <p align="center">
-  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="260" alt="Nirikshan working model meme" />
+  <img src="https://api.memegen.link/images/stonks/On-time_citizen_approvals/With_Nirikshan_working_model.png" width="260" alt="Nirikshan working model meme" />
 </p>
 
 ---
