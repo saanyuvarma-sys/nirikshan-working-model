@@ -6,7 +6,7 @@
 > *"Problem statement: 10 paragraphs. Working model: one clean interactive prototype."* 😎⚡
 
 <p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="320" alt="Coding furiously meme" />
+  <img src="https://api.memegen.link/images/stonks/On-time_government_approvals/With_Nirikshan_SLA_tracking.png" width="320" alt="Coding furiously meme" />
 </p>
 
 ---
